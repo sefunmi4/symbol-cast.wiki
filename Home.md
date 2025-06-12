@@ -50,14 +50,14 @@ We’re early stage and looking for contributors to help build the future of sym
 ---
 
 🚀 Quick Start (Build Desktop App)
-
-git clone https://github.com/yourusername/symbolcast.git
+```bash
+git clone https://github.com/sefunmi4/symbolcast.git
 cd symbolcast
 mkdir build && cd build
 cmake ..
 make
 ./SymbolCast
-
+```
 
 
 ---
@@ -75,9 +75,13 @@ make
 We believe that gesture input is the future—as natural as speaking, drawing, or moving. If you believe in accessible, imaginative computing, help us grow:
 
 👉 Star the repo
+
 👉 Share your ideas
-👉 Join the guild
+
+👉 Join the community
 
 GitHub: [github.com/sefunmi4/symbol-cast](https://github.com/sefunmi4/symbol-cast)
+
 HN Post: [news.ycombinator.com/item?id=44252995](https://news.ycombinator.com/item?id=44252995)
+
 Discord: [Invite link](https://discord.gg/hshnx264)
