@@ -1,101 +1,83 @@
-🧙 SymbolCast – Gesture-to-Command Engine
+🪄 Welcome to SymbolCast
 
-Turn trackpad scribbles, VR motions, or mouse gestures into programmable spells.
+SymbolCast is an experimental cross-platform gesture engine for drawing shapes with a trackpad, mouse, keyboard, or VR controller and translating them into custom OS commands, code structures, or magical artifacts.
 
-⸻
+Our mission is to redefine human-computer interaction using symbol-based input — turning gestures into programmable actions, creative coding elements, or even communication tools (like sign language interfaces for AI assistants).
 
-✨ What is SymbolCast?
+✨ Draw a symbol. Cast a spell. Command your machine.
 
-SymbolCast is a cross-platform gesture input engine written in C++ that lets users draw symbols using their trackpad, mouse, keyboard strokes, or VR controllers to execute commands, code structures, or AI actions. It’s designed to feel like a native part of the OS, blending smoothly into both desktop and VR environments.
+---
 
-🌍 Why SymbolCast?
-
-Traditional input methods like keyboard shortcuts or voice commands aren’t ideal in every environment—especially VR or creative coding spaces. SymbolCast introduces a new modality for computing:
-	•	🖌️ Draw shapes or strokes
-	•	🧠 Recognize them via trained models
-	•	⚙️ Map them to actions, scripts, or commands
-
-It brings the feeling of magic back to computing.
-
-⸻
-
-🚀 Features
-	•	🖱️ Multi-Input Drawing: Trackpad, mouse, keyboard, or VR controller input.
-	•	🧠 Model Training Pipeline: Collect symbol data and train your own recognition models.
-	•	🧩 Command Mapping: Bind symbols to OS-level commands, scripts, or custom macros.
-	•	🪟 Frosted Glass UI: Lightweight, aesthetic UI that blends with any system.
-	•	🧰 Extensible Architecture: Add new gesture types, inputs, or symbol vocabularies easily.
-	•	🧙 Spell-Casting Mode (in progress): Combine symbols, words, and gestures to create interactive sequences or apps.
-
-⸻
-
-🛠️ Architecture Overview
-
-symbolcast/
-├── apps/
-│   ├── desktop/          # Qt app overlay for drawing and recognition
-│   └── vr/               # VR app for 3D gesture input (early prototype)
-├── core/                 # Input, gesture recording, recognition core
-├── data/                 # Collected datasets and symbol libraries
-├── models/               # Trained models (basic included, custom trainable)
-├── scripts/              # Model training, conversion, utility scripts
-└── config/
-    └── commands.json     # Symbol-to-command mapping
+🔧 What It Does
+	•	Draw-to-Command Pipeline
+Capture gesture input and map it to scripts, macros, or system actions.
+	•	Symbol Recognition (WIP)
+Train and use ML models to recognize custom user-drawn symbols and gestures.
+	•	Multi-Input Support
+Use trackpads, mouse strokes, keyboard paths, and VR controllers to draw.
+	•	Future Use Cases
+	•	Terminal-free gesture-based coding
+	•	VR spellcasting via gesture inputs
+	•	Assistive tech for deaf users using sign language to communicate with AI
+	•	Code structuring using shapes (e.g. circle = loop, triangle = if)
 
 
+---
 
-⸻
+🚧 Current Status
+- ✅ Desktop gesture overlay UI (draw + submit)
+- 🧠 Symbol-to-command mapping engine (in progress)
+- 🤖 Model training + prediction CLI (basic stub)
+- 🧪 VR gesture capture prototype
+- 🔜 Sign language → AI chat integration
+- 🔜 Symbol coding grammar (shapes = code structures)
 
-🧪 Try It Out
-	1.	Clone the repo
+---
 
-git clone https://github.com/your-username/symbolcast.git
+📡 How to Get Involved
+
+We’re early stage and looking for contributors to help build the future of symbol-based computing. Join us if you’re into:
+- C++ or Rust dev (cross-platform UI, gesture capture)
+- ML for symbol/gesture classification
+- VR/AR input systems
+- UX design for invisible interfaces
+- Accessibility tech and creative tooling
+
+🧙 Join the Discord
+
+[Invite Link Here – e.g., discord.gg/symbolcast]
+
+---
+
+🚀 Quick Start (Build Desktop App)
+
+git clone https://github.com/yourusername/symbolcast.git
 cd symbolcast
+mkdir build && cd build
+cmake ..
+make
+./SymbolCast
 
 
-	2.	Build the desktop app
-Follow instructions in README.md to compile with Qt.
-	3.	Draw a symbol on your trackpad or mouse!
-The system will recognize it and execute the mapped command.
 
-⸻
+---
 
-🧠 Train Your Own Symbols
-	1.	Run the recording tool to collect data
-	2.	Use scripts in /scripts/train.py or your own model training flow
-	3.	Replace the model in /models/ and update mappings in commands.json
+🧠 Learn More
+- Gesture Grammar Spec (coming soon)
+- Model Training Tutorial (WIP)
+- [Design Philosophy](https://github.com/docs/philosophy.md)
+- [Roadmap & Goals](https://github.com/docs/roadmap.md)
 
-⸻
+---
 
-🧵 Use Cases
-	•	Deaf users using sign language to interact with AI (future plan)
-	•	Artists and developers quickly invoking tools or templates
-	•	VR users navigating and controlling UIs with gestures
-	•	Hackers & coders creating programmable runes or macros
+🔥 Spread the Word
 
-⸻
+We believe that gesture input is the future—as natural as speaking, drawing, or moving. If you believe in accessible, imaginative computing, help us grow:
 
-🧭 Roadmap
-	•	Basic gesture capture (trackpad, mouse)
-	•	Symbol recognition pipeline (prototype)
-	•	Configurable command mapping
-	•	VR controller support
-	•	Spell + script chaining (e.g., “rune1 + rune2 = open terminal & run script”)
-	•	Sign language + AI interaction layer
-	•	Community-driven symbol library
+👉 Star the repo
+👉 Share your ideas
+👉 Join the guild
 
-⸻
-
-📢 Join the Guild
-
-SymbolCast is early but evolving fast.
-We’d love contributors, testers, or curious minds.
-	•	⭐ GitHub: [github.com/your-username/symbolcast](https://github.com/your-username/symbolcast)
-	•	💬 Discord: [Invite Link]
-	•	🗞️ Hacker News: [Submit & discuss here]
-
-⸻
-
-⚖️ License
-
-MIT – feel free to fork, remix, or enchant.
+GitHub: [github.com/sefunmi4/symbol-cast](https://github.com/sefunmi4/symbol-cast)
+HN Post: [news.ycombinator.com/item?id=44252995](https://news.ycombinator.com/item?id=44252995)
+Discord: [Invite link](https://discord.gg/hshnx264)
